@@ -1,0 +1,110 @@
+{
+  "auth": {
+    "login": {
+      "title": "欢迎回来",
+      "description": "输入您的账号信息登录系统",
+      "email": "邮箱地址",
+      "password": "密码",
+      "submit": "登录",
+      "error": "邮箱或密码错误",
+      "loading": "登录中..."
+    },
+    "errors": {
+      "invalid_credentials": "邮箱或密码错误",
+      "inactive_account": "账号已被禁用",
+      "required_fields": "请输入邮箱和密码"
+    }
+  },
+  "dashboard": {
+    "title": "我的工作台",
+    "welcome": "欢迎, {name}!",
+    "my_reports": "我的周报",
+    "create_report": "创建周报",
+    "week": "第{week}周",
+    "no_reports": "暂无周报",
+    "status": {
+      "PENDING": "待审核",
+      "APPROVED": "已通过",
+      "NEEDS_IMPROVEMENT": "需要改进"
+    }
+  },
+  "reports": {
+    "create": {
+      "title": "创建周报",
+      "edit_title": "编辑周报",
+      "title_placeholder": "周报标题",
+      "achievements": "本周成就",
+      "achievements_placeholder": "描述您本周的主要成就和完成的工作...",
+      "challenges": "遇到的挑战",
+      "challenges_placeholder": "描述您遇到的困难和挑战...",
+      "next_week_plan": "下周计划",
+      "next_week_plan_placeholder": "描述您下周的工作计划...",
+      "submit": "提交周报",
+      "update": "更新周报",
+      "cancel": "取消",
+      "success": "周报创建成功",
+      "update_success": "周报更新成功"
+    },
+    "fields": {
+      "title": "标题",
+      "date_range": "日期范围",
+      "achievements": "本周成就",
+      "challenges": "遇到的挑战",
+      "next_week_plan": "下周计划",
+      "feedback": "经理反馈",
+      "status": "状态",
+      "submitted_at": "提交时间"
+    }
+  },
+  "admin": {
+    "title": "管理后台",
+    "stats": {
+      "total_users": "总用户数",
+      "weekly_reports": "周报总数",
+      "submit_rate": "提交率",
+      "approved_reports": "已审核周报"
+    },
+    "users": {
+      "title": "用户管理",
+      "email": "邮箱",
+      "name": "姓名",
+      "role": "角色",
+      "department": "部门",
+      "status": "状态",
+      "actions": "操作",
+      "active": "活跃",
+      "inactive": "禁用"
+    },
+    "reports": {
+      "title": "周报管理",
+      "user": "用户",
+      "week": "周",
+      "status": "状态",
+      "submitted_at": "提交时间",
+      "actions": "操作"
+    }
+  },
+  "nav": {
+    "dashboard": "工作台",
+    "reports": "周报",
+    "admin": "管理后台",
+    "logout": "退出登录"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出现错误",
+    "success": "操作成功",
+    "confirm": "确定",
+    "cancel": "取消",
+    "save": "保存",
+    "edit": "编辑",
+    "delete": "删除",
+    "actions": "操作",
+    "no_data": "暂无数据"
+  },
+  "roles": {
+    "ADMIN": "管理员",
+    "MANAGER": "经理",
+    "USER": "普通用户"
+  }
+}
